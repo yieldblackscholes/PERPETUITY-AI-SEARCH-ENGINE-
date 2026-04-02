@@ -1,0 +1,10 @@
+streamlit
+requests
+python-dotenv
+numpy
+pandas
+vaderSentiment
+youtube-transcript-api
+duckduckgo_search
+ddgs
+anthropic
